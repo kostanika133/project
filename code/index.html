@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Unseen Empire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <button class="theme-toggle" onclick="themechange()">change theme</button>
+
+    <header class="hero">
+        <h1 class="welcome load">Discover the Hidden Architects <br><span>of Our Living World</span></h1>
+    </header>
+
+    <section class="content">
+        <div class="block reveal" id="first">        
+            <div class="info" >
+                <h2>The Dawn of Life</h2>
+                <p>Before the first mountains rose or the first forests bloomed, bacteria claimed the Earth. For over 3.5 billion years, these ancient pioneers have thrived in every extreme—from volcanic ocean vents to the frozen silence of the Antarctic ice.</p>
+            </div>
+            <img class="photo" src="pictures/bac1.jpg" alt="Ancient Bacteria">
+        </div>
+
+        <div class="block reveal" id="second">
+            <div class="info">
+                <h2>The Invisible Symphony</h2>
+                <p>The vast majority of microscopic life exists in a beautiful, silent harmony with us. Within your own body, trillions of microbial partners form a complex ecosystem, meticulously breaking down nutrients and maintaining the balance of life.</p>
+            </div>
+            <img class="photo" src="pictures/bac2.jpg" alt="Beneficial Microbes">
+        </div>
+
+        <div class="block reveal" id="third">
+            <div class="info">
+                <h2>A Misunderstood Legacy</h2>
+                <p>While we often associate the microscopic world with illness, only a staggering 1% of known species are pathogenic. The rest are the planet's ultimate recyclers—turning waste into life and ensuring Earth’s biological cycle never stops.</p>
+            </div>
+            <img class="photo" src="pictures/bac3.jpg" alt="Microscopic Ecosystem">
+        </div>
+    </section>
+
+    <div class="bacteria-explorer">
+    <h2>Microbial Catalog</h2>
+    <div class="bacteria-nav">
+        <button onclick="showBacteria('Deinococcus')">Cyanobacteria</button>
+        <button onclick="showBacteria('Bdellovibrio')">Bdellovibrio</button>
+        <button onclick="showBacteria('Lactobacillus')">Lactobacillus</button>
+        <button onclick="showBacteria('Alcanivorax')">Alcanivorax</button>
+    </div>
+
+    <div id="bacteria-display" class="display-box">
+        <p class="boring">Select a species above to learn more.</p>
+    </div>
+    
+</div>
+
+    <section>
+        <nav class="navbar">
+            <ul>
+                
+                <li><a href="shop/shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <a class="anotherst" href="money/plzmoney.html">help us</a>
+            </ul>
+        </nav>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

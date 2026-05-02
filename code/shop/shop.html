@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body> 
+
+<div class="spown">
+<h1>shop here for the unseen world</h1>
+</div>
+
+<div id="filters">
+<label><input type="checkbox" class="type-checkbox" value="culture" onchange="applyFilters()"> Cultures</label>
+<label><input type="checkbox" class="type-checkbox" value="toy" onchange="applyFilters()"> Toys</label>
+<label><input type="checkbox" class="type-checkbox" value="kit" onchange="applyFilters()"> Kits</label>
+<label><input type="checkbox" class="type-checkbox" value="model" onchange="applyFilters()"> Models</label>
+<label><input type="checkbox" id="under20" onchange="applyFilters()"> Under $20</label>
+</div>
+
+<div id="grid"></div>
+
+<section>
+<nav class="navbar">
+<ul>
+<li><a href="../index.html">Home</a></li>
+<li><a href="../contact.html">Contact</a></li>
+<a class="anotherst" href="../money/plzmoney.html">help us</a>
+<li><button class="theme-toggle" style="position: static;" onclick="themechange()">Change theme</button></li>
+</ul>
+</nav>
+</section>
+
+<script src="../script.js"></script>
+</body>
+</html>

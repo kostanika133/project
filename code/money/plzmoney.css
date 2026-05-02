@@ -1,0 +1,150 @@
+/* 1. Synced Theme Variables */
+:root {
+    --bg-color: #050505;
+    --text-color: #ffffff;
+    --accent-color: #00d4ff;
+    --nav-bg: #1a1a1a;
+    --card-bg: #111; /* Darker background for the card */
+}
+
+body.light-theme {
+    --bg-color: #f4f4f4;
+    --text-color: #1a1a1a;
+    --accent-color: #007bbd;
+    --nav-bg: #e0e0e0;
+    --card-bg: #ffffff; /* White background for light mode */
+}
+
+/* 2. Core Page Layout */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.4s ease, color 0.4s ease;
+    overflow-x: hidden;
+}
+
+.hero {
+    height: 300px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.welcome span {
+    color: var(--accent-color);
+}
+
+/* 3. Donation Card Styling */
+.donation-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px 100px 20px;
+}
+
+.donation-card {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    border: 1px solid var(--accent-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.4s ease, border 0.4s ease;
+}
+
+.donation-card h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+}
+
+.amount-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.amt-btn {
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid var(--accent-color);
+    background: transparent;
+    color: var(--text-color);
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.amt-btn:hover {
+    background: var(--accent-color);
+    color: #000;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
+}
+
+.pay-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 12px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: filter 0.2s, transform 0.1s;
+}
+
+.pay-btn:hover {
+    filter: brightness(1.1);
+}
+
+.pay-btn:active {
+    transform: scale(0.98);
+}
+
+/* 6. Navigation (Back to Home) */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: var(--nav-bg);
+    border: 1px solid var(--accent-color);
+    border-radius: 50px;
+    max-width: fit-content;
+    margin: 40px auto;
+    padding: 5px 25px;
+}
+
+.navbar a {
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--accent-color);
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: 2px solid var(--accent-color);
+    background: var(--nav-bg);
+    color: var(--text-color);
+    font-weight: bold;
+    cursor: pointer;
+}

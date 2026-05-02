@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <button class="theme-toggle bad" onclick="themechange()">change theme</button>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop/shop.html">Shop</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="content">
+    <h2 class="info" style="font-size: 36px; font-weight: 300;">Contact <span style="color: var(--accent-color);">Us</span></h2>
+    <p style="opacity: 0.6; margin-bottom: 40px;">Have a question about bacteria? We'd love to hear from you.</p>
+
+    <div class="display-box" style="align-items: start; gap: 60px;">
+
+      <div class="display-info">
+        <h3>Get in touch</h3>
+        <p>📧 hello@bacterialab.com</p>
+        <p>📞 +1 (555) 123-4567</p>
+        <p>📍 123 Microbe Street, Biology City</p>
+        <p>🕐 Mon–Fri, 9am–5pm</p>
+      </div>
+
+      <div class="inp" style="height: auto; align-items: start;">
+        <input class="username" type="text" placeholder="Your name" style="width: 100%; margin-bottom: 15px;">
+        <input class="username" type="email" placeholder="Your email" style="width: 100%; margin-bottom: 15px;">
+        <select class="username" style="width: 100%; margin-bottom: 15px;">
+          <option value="" disabled selected>Topic</option>
+          <option value="order">Order question</option>
+          <option value="product">Product info</option>
+          <option value="other">Other</option>
+        </select>
+        <textarea class="username" placeholder="Your message" style="width: 100%; height: 120px; resize: vertical; padding: 6px;"></textarea>
+        <a class="sing" style="width: 100%; margin-top: 15px; box-sizing: border-box;">Send message</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
